@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Browser is launched sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[Login done sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[Test Case 1 is passed]]>
+    </line>
+    <line>
+      <![CDATA[Searching the Product]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on the first Product]]>
+    </line>
+    <line>
+      <![CDATA[Test Case 3 is passed]]>
+    </line>
+    <line>
+      <![CDATA[Browser is launched sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[Login done sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[Test Case 1 is passed]]>
+    </line>
+    <line>
+      <![CDATA[Searching the Product]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on the first Product]]>
+    </line>
+    <line>
+      <![CDATA[Test Case 3 is passed]]>
+    </line>
+    <line>
+      <![CDATA[Product adding to WishList & Add to Cart]]>
+    </line>
+    <line>
+      <![CDATA[Test Case 4 is passed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-06-29T19:35:53 IST" name="Suite" finished-at="2026-06-29T19:37:43 IST" duration-ms="110514">
+    <groups>
+    </groups>
+    <test started-at="2026-06-29T19:35:53 IST" name="Test" finished-at="2026-06-29T19:37:43 IST" duration-ms="110514">
+      <class name="smokeSuite.AmazonE2E.TC_04_LoginWishlistAddToCart">
+        <test-method is-config="true" signature="launchOfBrowser(java.lang.String)[pri:0, instance:smokeSuite.AmazonE2E.TC_04_LoginWishlistAddToCart@1623b78d]" started-at="2026-06-29T19:36:43 IST" name="launchOfBrowser" finished-at="2026-06-29T19:36:57 IST" duration-ms="14795" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchOfBrowser -->
+        <test-method signature="addToCart()[pri:0, instance:smokeSuite.AmazonE2E.TC_04_LoginWishlistAddToCart@1623b78d]" started-at="2026-06-29T19:36:57 IST" name="addToCart" finished-at="2026-06-29T19:37:43 IST" duration-ms="45704" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser is launched sucessfully]]>
+            </line>
+            <line>
+              <![CDATA[Login done sucessfully]]>
+            </line>
+            <line>
+              <![CDATA[Test Case 1 is passed]]>
+            </line>
+            <line>
+              <![CDATA[Searching the Product]]>
+            </line>
+            <line>
+              <![CDATA[Clicking on the first Product]]>
+            </line>
+            <line>
+              <![CDATA[Test Case 3 is passed]]>
+            </line>
+            <line>
+              <![CDATA[Product adding to WishList & Add to Cart]]>
+            </line>
+            <line>
+              <![CDATA[Test Case 4 is passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addToCart -->
+      </class> <!-- smokeSuite.AmazonE2E.TC_04_LoginWishlistAddToCart -->
+      <class name="smokeSuite.AmazonE2E.TC_03_LoginSearchingAndClickingonFirst">
+        <test-method is-config="true" signature="launchOfBrowser(java.lang.String)[pri:0, instance:smokeSuite.AmazonE2E.TC_03_LoginSearchingAndClickingonFirst@694abbdc]" started-at="2026-06-29T19:35:53 IST" name="launchOfBrowser" finished-at="2026-06-29T19:36:12 IST" duration-ms="19234" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchOfBrowser -->
+        <test-method signature="clickOnFirst()[pri:0, instance:smokeSuite.AmazonE2E.TC_03_LoginSearchingAndClickingonFirst@694abbdc]" started-at="2026-06-29T19:36:12 IST" name="clickOnFirst" finished-at="2026-06-29T19:36:42 IST" duration-ms="30000" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser is launched sucessfully]]>
+            </line>
+            <line>
+              <![CDATA[Login done sucessfully]]>
+            </line>
+            <line>
+              <![CDATA[Test Case 1 is passed]]>
+            </line>
+            <line>
+              <![CDATA[Searching the Product]]>
+            </line>
+            <line>
+              <![CDATA[Clicking on the first Product]]>
+            </line>
+            <line>
+              <![CDATA[Test Case 3 is passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- clickOnFirst -->
+      </class> <!-- smokeSuite.AmazonE2E.TC_03_LoginSearchingAndClickingonFirst -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
